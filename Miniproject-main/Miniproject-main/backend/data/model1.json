@@ -1,0 +1,1051 @@
+{
+    "nodes": [
+        {
+            "id": "Safiya",
+            "user": "Safiya",
+            "risk": 54.73210131318889,
+            "accountNumber": "3308986593",
+            "metrics": {
+                "totalVolume": 35872,
+                "avgAmount": 5978.666666666667,
+                "maxAmount": 9916,
+                "velocity": 0.000019654088050314464,
+                "transactionCount": 6,
+                "inCount": 4,
+                "outCount": 2
+            },
+            "riskDetails": {
+                "structural": "80.0",
+                "behavioral": "27.3",
+                "ml": "41.8",
+                "proximity": "100.0"
+            },
+            "color": "#EA580C"
+        },
+        {
+            "id": "Sana",
+            "user": "Sana",
+            "risk": 46.83532558645595,
+            "accountNumber": "AC27713",
+            "metrics": {
+                "totalVolume": 26004,
+                "avgAmount": 4334,
+                "maxAmount": 7775,
+                "velocity": 0.000019654088050314464,
+                "transactionCount": 6,
+                "inCount": 4,
+                "outCount": 2
+            },
+            "riskDetails": {
+                "structural": "80.0",
+                "behavioral": "19.8",
+                "ml": "29.7",
+                "proximity": "80.0"
+            },
+            "color": "#FACC15"
+        },
+        {
+            "id": "Siya",
+            "user": "Siya",
+            "risk": 52.38066804502888,
+            "accountNumber": "6829331251",
+            "metrics": {
+                "totalVolume": 24141,
+                "avgAmount": 3017.625,
+                "maxAmount": 5046,
+                "velocity": 0.00002620545073375262,
+                "transactionCount": 8,
+                "inCount": 5,
+                "outCount": 3
+            },
+            "riskDetails": {
+                "structural": "85.0",
+                "behavioral": "18.4",
+                "ml": "44.6",
+                "proximity": "80.0"
+            },
+            "color": "#EA580C"
+        },
+        {
+            "id": "Sona",
+            "user": "Sona",
+            "risk": 56.55545063163261,
+            "accountNumber": "AC70350",
+            "metrics": {
+                "totalVolume": 33837,
+                "avgAmount": 3383.7,
+                "maxAmount": 7026,
+                "velocity": 0.00003275681341719078,
+                "transactionCount": 10,
+                "inCount": 5,
+                "outCount": 6
+            },
+            "riskDetails": {
+                "structural": "100.0",
+                "behavioral": "25.7",
+                "ml": "36.1",
+                "proximity": "80.0"
+            },
+            "color": "#EA580C"
+        },
+        {
+            "id": "Ihaan",
+            "user": "Ihaan",
+            "risk": 54.73073469689479,
+            "accountNumber": "6227064803",
+            "metrics": {
+                "totalVolume": 52779,
+                "avgAmount": 5864.333333333333,
+                "maxAmount": 9072,
+                "velocity": 0.0000294811320754717,
+                "transactionCount": 9,
+                "inCount": 5,
+                "outCount": 4
+            },
+            "riskDetails": {
+                "structural": "90.0",
+                "behavioral": "40.2",
+                "ml": "18.9",
+                "proximity": "100.0"
+            },
+            "color": "#EA580C"
+        },
+        {
+            "id": "Nanadhana",
+            "user": "Nanadhana",
+            "risk": 55.27453715640397,
+            "accountNumber": "2771966203",
+            "metrics": {
+                "totalVolume": 50970,
+                "avgAmount": 5097,
+                "maxAmount": 9916,
+                "velocity": 0.00003275681341719078,
+                "transactionCount": 10,
+                "inCount": 5,
+                "outCount": 5
+            },
+            "riskDetails": {
+                "structural": "95.0",
+                "behavioral": "38.8",
+                "ml": "17.1",
+                "proximity": "100.0"
+            },
+            "color": "#EA580C"
+        },
+        {
+            "id": "Nelvin",
+            "user": "Nelvin",
+            "risk": 80.93864850745065,
+            "accountNumber": "5072905078",
+            "metrics": {
+                "totalVolume": 70794,
+                "avgAmount": 5445.692307692308,
+                "maxAmount": 8772,
+                "velocity": 0.00004258385744234801,
+                "transactionCount": 13,
+                "inCount": 3,
+                "outCount": 10
+            },
+            "riskDetails": {
+                "structural": "100.0",
+                "behavioral": "53.9",
+                "ml": "82.6",
+                "proximity": "100.0"
+            },
+            "color": "#7F1D1D"
+        },
+        {
+            "id": "Mishal",
+            "user": "Mishal",
+            "risk": 58.86427874056916,
+            "accountNumber": "AC71488",
+            "metrics": {
+                "totalVolume": 47204,
+                "avgAmount": 4720.4,
+                "maxAmount": 8404,
+                "velocity": 0.00003275681341719078,
+                "transactionCount": 10,
+                "inCount": 5,
+                "outCount": 6
+            },
+            "riskDetails": {
+                "structural": "100.0",
+                "behavioral": "35.9",
+                "ml": "27.0",
+                "proximity": "100.0"
+            },
+            "color": "#EA580C"
+        },
+        {
+            "id": "Sharika",
+            "user": "Sharika",
+            "risk": 63.029001731134414,
+            "accountNumber": "AC95350",
+            "metrics": {
+                "totalVolume": 13270,
+                "avgAmount": 2654,
+                "maxAmount": 4542,
+                "velocity": 0.00001637840670859539,
+                "transactionCount": 5,
+                "inCount": 4,
+                "outCount": 2
+            },
+            "riskDetails": {
+                "structural": "80.0",
+                "behavioral": "10.1",
+                "ml": "100.0",
+                "proximity": "60.0"
+            },
+            "color": "#EA580C"
+        }
+    ],
+    "links": [
+        {
+            "source": "Safiya",
+            "target": "Sana",
+            "color": "#FACC15",
+            "timestamp": "2026-04-02T18:30:00.000Z"
+        },
+        {
+            "source": "Siya",
+            "target": "Sona",
+            "color": "#FACC15",
+            "timestamp": "2026-03-02T18:30:00.000Z"
+        },
+        {
+            "source": "Ihaan",
+            "target": "Sona",
+            "color": "#FACC15",
+            "timestamp": "2026-02-02T18:30:00.000Z"
+        },
+        {
+            "source": "Nanadhana",
+            "target": "Siya",
+            "color": "#FACC15",
+            "timestamp": "2026-02-02T18:30:00.000Z"
+        },
+        {
+            "source": "Sona",
+            "target": "Siya",
+            "color": "#FACC15",
+            "timestamp": "2026-03-02T18:30:00.000Z"
+        },
+        {
+            "source": "Nelvin",
+            "target": "Mishal",
+            "color": "#FACC15",
+            "timestamp": "2026-05-02T18:30:00.000Z"
+        },
+        {
+            "source": "Sona",
+            "target": "Sharika",
+            "color": "#FACC15",
+            "timestamp": "2026-03-02T18:30:00.000Z"
+        },
+        {
+            "source": "Sana",
+            "target": "Ihaan",
+            "color": "#FACC15",
+            "timestamp": "2026-07-02T18:30:00.000Z"
+        },
+        {
+            "source": "Sona",
+            "target": "Ihaan",
+            "color": "#FACC15",
+            "timestamp": "2026-03-02T18:30:00.000Z"
+        },
+        {
+            "source": "Nelvin",
+            "target": "Nanadhana",
+            "color": "#FACC15",
+            "timestamp": "2026-07-02T18:30:00.000Z"
+        },
+        {
+            "source": "Sona",
+            "target": "Sona",
+            "color": "#FACC15",
+            "timestamp": "2026-06-02T18:30:00.000Z"
+        },
+        {
+            "source": "Nelvin",
+            "target": "Nanadhana",
+            "color": "#FACC15",
+            "timestamp": "2026-08-02T18:30:00.000Z"
+        },
+        {
+            "source": "Mishal",
+            "target": "Ihaan",
+            "color": "#FACC15",
+            "timestamp": "2026-01-02T18:30:00.000Z"
+        },
+        {
+            "source": "Nanadhana",
+            "target": "Ihaan",
+            "color": "#FACC15",
+            "timestamp": "2026-01-02T18:30:00.000Z"
+        },
+        {
+            "source": "Sona",
+            "target": "Siya",
+            "color": "#FACC15",
+            "timestamp": "2026-01-02T18:30:00.000Z"
+        },
+        {
+            "source": "Nelvin",
+            "target": "Safiya",
+            "color": "#FACC15",
+            "timestamp": "2026-07-02T18:30:00.000Z"
+        },
+        {
+            "source": "Mishal",
+            "target": "Sona",
+            "color": "#FACC15",
+            "timestamp": "2026-06-02T18:30:00.000Z"
+        },
+        {
+            "source": "Mishal",
+            "target": "Sana",
+            "color": "#FACC15",
+            "timestamp": "2026-04-02T18:30:00.000Z"
+        },
+        {
+            "source": "Mishal",
+            "target": "Ihaan",
+            "color": "#FACC15",
+            "timestamp": "2026-02-02T18:30:00.000Z"
+        },
+        {
+            "source": "Siya",
+            "target": "Sharika",
+            "color": "#FACC15",
+            "timestamp": "2026-04-02T18:30:00.000Z"
+        },
+        {
+            "source": "Nelvin",
+            "target": "Sana",
+            "color": "#FACC15",
+            "timestamp": "2026-04-02T18:30:00.000Z"
+        },
+        {
+            "source": "Ihaan",
+            "target": "Sana",
+            "color": "#FACC15",
+            "timestamp": "2026-01-02T18:30:00.000Z"
+        },
+        {
+            "source": "Nelvin",
+            "target": "Sona",
+            "color": "#FACC15",
+            "timestamp": "2026-06-02T18:30:00.000Z"
+        },
+        {
+            "source": "Nelvin",
+            "target": "Safiya",
+            "color": "#FACC15",
+            "timestamp": "2026-05-02T18:30:00.000Z"
+        },
+        {
+            "source": "Mishal",
+            "target": "Nanadhana",
+            "color": "#FACC15",
+            "timestamp": "2026-07-02T18:30:00.000Z"
+        },
+        {
+            "source": "Siya",
+            "target": "Sharika",
+            "color": "#FACC15",
+            "timestamp": "2026-07-02T18:30:00.000Z"
+        },
+        {
+            "source": "Sharika",
+            "target": "Nanadhana",
+            "color": "#FACC15",
+            "timestamp": "2026-02-02T18:30:00.000Z"
+        },
+        {
+            "source": "Nanadhana",
+            "target": "Mishal",
+            "color": "#FACC15",
+            "timestamp": "2026-04-02T18:30:00.000Z"
+        },
+        {
+            "source": "Sharika",
+            "target": "Sharika",
+            "color": "#FACC15",
+            "timestamp": "2026-04-02T18:30:00.000Z"
+        },
+        {
+            "source": "Nanadhana",
+            "target": "Safiya",
+            "color": "#FACC15",
+            "timestamp": "2026-01-02T18:30:00.000Z"
+        },
+        {
+            "source": "Nelvin",
+            "target": "Siya",
+            "color": "#FACC15",
+            "timestamp": "2026-03-02T18:30:00.000Z"
+        },
+        {
+            "source": "Nelvin",
+            "target": "Safiya",
+            "color": "#FACC15",
+            "timestamp": "2026-06-02T18:30:00.000Z"
+        },
+        {
+            "source": "Sana",
+            "target": "Nelvin",
+            "color": "#FACC15",
+            "timestamp": "2026-08-02T18:30:00.000Z"
+        },
+        {
+            "source": "Mishal",
+            "target": "Mishal",
+            "color": "#FACC15",
+            "timestamp": "2026-04-02T18:30:00.000Z"
+        },
+        {
+            "source": "Ihaan",
+            "target": "Nelvin",
+            "color": "#FACC15",
+            "timestamp": "2026-04-02T18:30:00.000Z"
+        },
+        {
+            "source": "Ihaan",
+            "target": "Mishal",
+            "color": "#FACC15",
+            "timestamp": "2026-06-02T18:30:00.000Z"
+        },
+        {
+            "source": "Nanadhana",
+            "target": "Siya",
+            "color": "#FACC15",
+            "timestamp": "2026-01-02T18:30:00.000Z"
+        },
+        {
+            "source": "Sona",
+            "target": "Nanadhana",
+            "color": "#FACC15",
+            "timestamp": "2026-04-02T18:30:00.000Z"
+        },
+        {
+            "source": "Nelvin",
+            "target": "Mishal",
+            "color": "#FACC15",
+            "timestamp": "2026-05-02T18:30:00.000Z"
+        },
+        {
+            "source": "Safiya",
+            "target": "Nelvin",
+            "color": "#FACC15",
+            "timestamp": "2026-07-02T18:30:00.000Z"
+        }
+    ],
+    "transactions": [
+        {
+            "id": "TXN-3012",
+            "source": "Mishal",
+            "target": "Ihaan",
+            "amount": 5085,
+            "timestamp": "2026-01-02T18:30:00.000Z",
+            "type": "DEBIT",
+            "status": "Completed",
+            "accountBalance": 47518,
+            "merchantId": "M985",
+            "location": "Kozhikode",
+            "senderName": "Mishal",
+            "senderId": "SID6101",
+            "senderAccountNo": "4629521715"
+        },
+        {
+            "id": "TXN-3013",
+            "source": "Nanadhana",
+            "target": "Ihaan",
+            "amount": 9072,
+            "timestamp": "2026-01-02T18:30:00.000Z",
+            "type": "CREDIT",
+            "status": "Completed",
+            "accountBalance": 39867,
+            "merchantId": "M417",
+            "location": "Bangalore",
+            "senderName": "Nanadhana",
+            "senderId": "SID7267",
+            "senderAccountNo": "1251496328"
+        },
+        {
+            "id": "TXN-3014",
+            "source": "Sona",
+            "target": "Siya",
+            "amount": 1780,
+            "timestamp": "2026-01-02T18:30:00.000Z",
+            "type": "PAYMENT",
+            "status": "Completed",
+            "accountBalance": 24803,
+            "merchantId": "M196",
+            "location": "Trivandrum",
+            "senderName": "Sona",
+            "senderId": "SID6990",
+            "senderAccountNo": "8852969744"
+        },
+        {
+            "id": "TXN-3021",
+            "source": "Ihaan",
+            "target": "Sana",
+            "amount": 6619,
+            "timestamp": "2026-01-02T18:30:00.000Z",
+            "type": "DEBIT",
+            "status": "Completed",
+            "accountBalance": 41131,
+            "merchantId": "M151",
+            "location": "Delhi",
+            "senderName": "Ihaan",
+            "senderId": "SID1867",
+            "senderAccountNo": "2590081911"
+        },
+        {
+            "id": "TXN-3029",
+            "source": "Nanadhana",
+            "target": "Safiya",
+            "amount": 9916,
+            "timestamp": "2026-01-02T18:30:00.000Z",
+            "type": "PAYMENT",
+            "status": "Completed",
+            "accountBalance": 24392,
+            "merchantId": "M462",
+            "location": "Bangalore",
+            "senderName": "Nanadhana",
+            "senderId": "SID3358",
+            "senderAccountNo": "1903842418"
+        },
+        {
+            "id": "TXN-3036",
+            "source": "Nanadhana",
+            "target": "Siya",
+            "amount": 3835,
+            "timestamp": "2026-01-02T18:30:00.000Z",
+            "type": "PAYMENT",
+            "status": "Completed",
+            "accountBalance": 11017,
+            "merchantId": "M946",
+            "location": "Delhi",
+            "senderName": "Nanadhana",
+            "senderId": "SID9826",
+            "senderAccountNo": "1709441118"
+        },
+        {
+            "id": "TXN-3002",
+            "source": "Ihaan",
+            "target": "Sona",
+            "amount": 1668,
+            "timestamp": "2026-02-02T18:30:00.000Z",
+            "type": "TRANSFER",
+            "status": "Completed",
+            "accountBalance": 14429,
+            "merchantId": "M546",
+            "location": "Trivandrum",
+            "senderName": "Ihaan",
+            "senderId": "SID2305",
+            "senderAccountNo": "6227064803"
+        },
+        {
+            "id": "TXN-3003",
+            "source": "Nanadhana",
+            "target": "Siya",
+            "amount": 1803,
+            "timestamp": "2026-02-02T18:30:00.000Z",
+            "type": "DEBIT",
+            "status": "Completed",
+            "accountBalance": 49479,
+            "merchantId": "M430",
+            "location": "Bangalore",
+            "senderName": "Nanadhana",
+            "senderId": "SID6315",
+            "senderAccountNo": "2771966203"
+        },
+        {
+            "id": "TXN-3018",
+            "source": "Mishal",
+            "target": "Ihaan",
+            "amount": 7123,
+            "timestamp": "2026-02-02T18:30:00.000Z",
+            "type": "DEBIT",
+            "status": "Completed",
+            "accountBalance": 22983,
+            "merchantId": "M555",
+            "location": "Mumbai",
+            "senderName": "Mishal",
+            "senderId": "SID2024",
+            "senderAccountNo": "3750388985"
+        },
+        {
+            "id": "TXN-3026",
+            "source": "Sharika",
+            "target": "Nanadhana",
+            "amount": 1361,
+            "timestamp": "2026-02-02T18:30:00.000Z",
+            "type": "DEBIT",
+            "status": "Completed",
+            "accountBalance": 48074,
+            "merchantId": "M382",
+            "location": "Chennai",
+            "senderName": "Sharika",
+            "senderId": "SID4636",
+            "senderAccountNo": "6832358757"
+        },
+        {
+            "id": "TXN-3001",
+            "source": "Siya",
+            "target": "Sona",
+            "amount": 5046,
+            "timestamp": "2026-03-02T18:30:00.000Z",
+            "type": "DEBIT",
+            "status": "Completed",
+            "accountBalance": 36914,
+            "merchantId": "M288",
+            "location": "Bangalore",
+            "senderName": "Siya",
+            "senderId": "SID3118",
+            "senderAccountNo": "6829331251"
+        },
+        {
+            "id": "TXN-3004",
+            "source": "Sona",
+            "target": "Siya",
+            "amount": 1402,
+            "timestamp": "2026-03-02T18:30:00.000Z",
+            "type": "TRANSFER",
+            "status": "Completed",
+            "accountBalance": 20920,
+            "merchantId": "M338",
+            "location": "Delhi",
+            "senderName": "Sona",
+            "senderId": "SID8441",
+            "senderAccountNo": "6294377968"
+        },
+        {
+            "id": "TXN-3006",
+            "source": "Sona",
+            "target": "Sharika",
+            "amount": 3038,
+            "timestamp": "2026-03-02T18:30:00.000Z",
+            "type": "CREDIT",
+            "status": "Completed",
+            "accountBalance": 35400,
+            "merchantId": "M101",
+            "location": "Kochi",
+            "senderName": "Sona",
+            "senderId": "SID4986",
+            "senderAccountNo": "8304833193"
+        },
+        {
+            "id": "TXN-3008",
+            "source": "Sona",
+            "target": "Ihaan",
+            "amount": 6259,
+            "timestamp": "2026-03-02T18:30:00.000Z",
+            "type": "CREDIT",
+            "status": "Completed",
+            "accountBalance": 18557,
+            "merchantId": "M770",
+            "location": "Delhi",
+            "senderName": "Sona",
+            "senderId": "SID1513",
+            "senderAccountNo": "3960338186"
+        },
+        {
+            "id": "TXN-3030",
+            "source": "Nelvin",
+            "target": "Siya",
+            "amount": 3109,
+            "timestamp": "2026-03-02T18:30:00.000Z",
+            "type": "CREDIT",
+            "status": "Completed",
+            "accountBalance": 8993,
+            "merchantId": "M796",
+            "location": "Kozhikode",
+            "senderName": "Nelvin",
+            "senderId": "SID5576",
+            "senderAccountNo": "3682856513"
+        },
+        {
+            "id": "TXN-3000",
+            "source": "Safiya",
+            "target": "Sana",
+            "amount": 1137,
+            "timestamp": "2026-04-02T18:30:00.000Z",
+            "type": "DEBIT",
+            "status": "Completed",
+            "accountBalance": 32200,
+            "merchantId": "M570",
+            "location": "Hyderabad",
+            "senderName": "Safiya",
+            "senderId": "SID2467",
+            "senderAccountNo": "3308986593"
+        },
+        {
+            "id": "TXN-3017",
+            "source": "Mishal",
+            "target": "Sana",
+            "amount": 626,
+            "timestamp": "2026-04-02T18:30:00.000Z",
+            "type": "PAYMENT",
+            "status": "Completed",
+            "accountBalance": 18476,
+            "merchantId": "M781",
+            "location": "Kozhikode",
+            "senderName": "Mishal",
+            "senderId": "SID8683",
+            "senderAccountNo": "2839219231"
+        },
+        {
+            "id": "TXN-3019",
+            "source": "Siya",
+            "target": "Sharika",
+            "amount": 2624,
+            "timestamp": "2026-04-02T18:30:00.000Z",
+            "type": "CREDIT",
+            "status": "Completed",
+            "accountBalance": 22034,
+            "merchantId": "M760",
+            "location": "Kochi",
+            "senderName": "Siya",
+            "senderId": "SID1526",
+            "senderAccountNo": "7181821109"
+        },
+        {
+            "id": "TXN-3020",
+            "source": "Nelvin",
+            "target": "Sana",
+            "amount": 2142,
+            "timestamp": "2026-04-02T18:30:00.000Z",
+            "type": "PAYMENT",
+            "status": "Completed",
+            "accountBalance": 39050,
+            "merchantId": "M474",
+            "location": "Bangalore",
+            "senderName": "Nelvin",
+            "senderId": "SID3100",
+            "senderAccountNo": "7341121055"
+        },
+        {
+            "id": "TXN-3027",
+            "source": "Nanadhana",
+            "target": "Mishal",
+            "amount": 3475,
+            "timestamp": "2026-04-02T18:30:00.000Z",
+            "type": "PAYMENT",
+            "status": "Completed",
+            "accountBalance": 19880,
+            "merchantId": "M311",
+            "location": "Bangalore",
+            "senderName": "Nanadhana",
+            "senderId": "SID6604",
+            "senderAccountNo": "9557443047"
+        },
+        {
+            "id": "TXN-3028",
+            "source": "Sharika",
+            "target": "Sharika",
+            "amount": 1705,
+            "timestamp": "2026-04-02T18:30:00.000Z",
+            "type": "TRANSFER",
+            "status": "Completed",
+            "accountBalance": 11180,
+            "merchantId": "M414",
+            "location": "Bangalore",
+            "senderName": "Sharika",
+            "senderId": "SID3339",
+            "senderAccountNo": "5447017677"
+        },
+        {
+            "id": "TXN-3033",
+            "source": "Mishal",
+            "target": "Mishal",
+            "amount": 2812,
+            "timestamp": "2026-04-02T18:30:00.000Z",
+            "type": "PAYMENT",
+            "status": "Completed",
+            "accountBalance": 31083,
+            "merchantId": "M521",
+            "location": "Delhi",
+            "senderName": "Mishal",
+            "senderId": "SID2829",
+            "senderAccountNo": "8592633374"
+        },
+        {
+            "id": "TXN-3034",
+            "source": "Ihaan",
+            "target": "Nelvin",
+            "amount": 2976,
+            "timestamp": "2026-04-02T18:30:00.000Z",
+            "type": "CREDIT",
+            "status": "Completed",
+            "accountBalance": 44215,
+            "merchantId": "M984",
+            "location": "Bangalore",
+            "senderName": "Ihaan",
+            "senderId": "SID6793",
+            "senderAccountNo": "9290153728"
+        },
+        {
+            "id": "TXN-3037",
+            "source": "Sona",
+            "target": "Nanadhana",
+            "amount": 1084,
+            "timestamp": "2026-04-02T18:30:00.000Z",
+            "type": "DEBIT",
+            "status": "Completed",
+            "accountBalance": 22356,
+            "merchantId": "M607",
+            "location": "Kochi",
+            "senderName": "Sona",
+            "senderId": "SID7001",
+            "senderAccountNo": "5831840255"
+        },
+        {
+            "id": "TXN-3005",
+            "source": "Nelvin",
+            "target": "Mishal",
+            "amount": 1296,
+            "timestamp": "2026-05-02T18:30:00.000Z",
+            "type": "DEBIT",
+            "status": "Completed",
+            "accountBalance": 9793,
+            "merchantId": "M756",
+            "location": "Kochi",
+            "senderName": "Nelvin",
+            "senderId": "SID2373",
+            "senderAccountNo": "5072905078"
+        },
+        {
+            "id": "TXN-3023",
+            "source": "Nelvin",
+            "target": "Safiya",
+            "amount": 5653,
+            "timestamp": "2026-05-02T18:30:00.000Z",
+            "type": "PAYMENT",
+            "status": "Completed",
+            "accountBalance": 1331,
+            "merchantId": "M788",
+            "location": "Delhi",
+            "senderName": "Nelvin",
+            "senderId": "SID5493",
+            "senderAccountNo": "4937978644"
+        },
+        {
+            "id": "TXN-3038",
+            "source": "Nelvin",
+            "target": "Mishal",
+            "amount": 8404,
+            "timestamp": "2026-05-02T18:30:00.000Z",
+            "type": "TRANSFER",
+            "status": "Completed",
+            "accountBalance": 9930,
+            "merchantId": "M495",
+            "location": "Kochi",
+            "senderName": "Nelvin",
+            "senderId": "SID3290",
+            "senderAccountNo": "6987484142"
+        },
+        {
+            "id": "TXN-3010",
+            "source": "Sona",
+            "target": "Sona",
+            "amount": 1460,
+            "timestamp": "2026-06-02T18:30:00.000Z",
+            "type": "PAYMENT",
+            "status": "Completed",
+            "accountBalance": 30475,
+            "merchantId": "M243",
+            "location": "Mumbai",
+            "senderName": "Sona",
+            "senderId": "SID7620",
+            "senderAccountNo": "6523966279"
+        },
+        {
+            "id": "TXN-3016",
+            "source": "Mishal",
+            "target": "Sona",
+            "amount": 5074,
+            "timestamp": "2026-06-02T18:30:00.000Z",
+            "type": "TRANSFER",
+            "status": "Completed",
+            "accountBalance": 12583,
+            "merchantId": "M949",
+            "location": "Chennai",
+            "senderName": "Mishal",
+            "senderId": "SID2025",
+            "senderAccountNo": "7432064943"
+        },
+        {
+            "id": "TXN-3022",
+            "source": "Nelvin",
+            "target": "Sona",
+            "amount": 7026,
+            "timestamp": "2026-06-02T18:30:00.000Z",
+            "type": "DEBIT",
+            "status": "Completed",
+            "accountBalance": 9171,
+            "merchantId": "M845",
+            "location": "Trivandrum",
+            "senderName": "Nelvin",
+            "senderId": "SID3793",
+            "senderAccountNo": "7129297023"
+        },
+        {
+            "id": "TXN-3031",
+            "source": "Nelvin",
+            "target": "Safiya",
+            "amount": 6318,
+            "timestamp": "2026-06-02T18:30:00.000Z",
+            "type": "TRANSFER",
+            "status": "Completed",
+            "accountBalance": 27801,
+            "merchantId": "M261",
+            "location": "Mumbai",
+            "senderName": "Nelvin",
+            "senderId": "SID3102",
+            "senderAccountNo": "6455359103"
+        },
+        {
+            "id": "TXN-3035",
+            "source": "Ihaan",
+            "target": "Mishal",
+            "amount": 6202,
+            "timestamp": "2026-06-02T18:30:00.000Z",
+            "type": "TRANSFER",
+            "status": "Completed",
+            "accountBalance": 3571,
+            "merchantId": "M319",
+            "location": "Mumbai",
+            "senderName": "Ihaan",
+            "senderId": "SID1439",
+            "senderAccountNo": "8849749252"
+        },
+        {
+            "id": "TXN-3007",
+            "source": "Sana",
+            "target": "Ihaan",
+            "amount": 7775,
+            "timestamp": "2026-07-02T18:30:00.000Z",
+            "type": "PAYMENT",
+            "status": "Completed",
+            "accountBalance": 45106,
+            "merchantId": "M186",
+            "location": "Mumbai",
+            "senderName": "Sana",
+            "senderId": "SID2347",
+            "senderAccountNo": "2432683049"
+        },
+        {
+            "id": "TXN-3009",
+            "source": "Nelvin",
+            "target": "Nanadhana",
+            "amount": 8772,
+            "timestamp": "2026-07-02T18:30:00.000Z",
+            "type": "DEBIT",
+            "status": "Completed",
+            "accountBalance": 45448,
+            "merchantId": "M527",
+            "location": "Mumbai",
+            "senderName": "Nelvin",
+            "senderId": "SID1779",
+            "senderAccountNo": "8671080862"
+        },
+        {
+            "id": "TXN-3015",
+            "source": "Nelvin",
+            "target": "Safiya",
+            "amount": 7525,
+            "timestamp": "2026-07-02T18:30:00.000Z",
+            "type": "DEBIT",
+            "status": "Completed",
+            "accountBalance": 4577,
+            "merchantId": "M602",
+            "location": "Kozhikode",
+            "senderName": "Nelvin",
+            "senderId": "SID4871",
+            "senderAccountNo": "7396351887"
+        },
+        {
+            "id": "TXN-3024",
+            "source": "Mishal",
+            "target": "Nanadhana",
+            "amount": 7107,
+            "timestamp": "2026-07-02T18:30:00.000Z",
+            "type": "TRANSFER",
+            "status": "Completed",
+            "accountBalance": 44338,
+            "merchantId": "M951",
+            "location": "Bangalore",
+            "senderName": "Mishal",
+            "senderId": "SID9436",
+            "senderAccountNo": "3914545748"
+        },
+        {
+            "id": "TXN-3025",
+            "source": "Siya",
+            "target": "Sharika",
+            "amount": 4542,
+            "timestamp": "2026-07-02T18:30:00.000Z",
+            "type": "CREDIT",
+            "status": "Completed",
+            "accountBalance": 13583,
+            "merchantId": "M501",
+            "location": "Bangalore",
+            "senderName": "Siya",
+            "senderId": "SID9876",
+            "senderAccountNo": "8381112603"
+        },
+        {
+            "id": "TXN-3039",
+            "source": "Safiya",
+            "target": "Nelvin",
+            "amount": 5323,
+            "timestamp": "2026-07-02T18:30:00.000Z",
+            "type": "CREDIT",
+            "status": "Completed",
+            "accountBalance": 21087,
+            "merchantId": "M479",
+            "location": "Mumbai",
+            "senderName": "Safiya",
+            "senderId": "SID9678",
+            "senderAccountNo": "9436266227"
+        },
+        {
+            "id": "TXN-3011",
+            "source": "Nelvin",
+            "target": "Nanadhana",
+            "amount": 4545,
+            "timestamp": "2026-08-02T18:30:00.000Z",
+            "type": "DEBIT",
+            "status": "Completed",
+            "accountBalance": 46193,
+            "merchantId": "M565",
+            "location": "Bangalore",
+            "senderName": "Nelvin",
+            "senderId": "SID3396",
+            "senderAccountNo": "2530733435"
+        },
+        {
+            "id": "TXN-3032",
+            "source": "Sana",
+            "target": "Nelvin",
+            "amount": 7705,
+            "timestamp": "2026-08-02T18:30:00.000Z",
+            "type": "CREDIT",
+            "status": "Completed",
+            "accountBalance": 32284,
+            "merchantId": "M890",
+            "location": "Bangalore",
+            "senderName": "Sana",
+            "senderId": "SID8695",
+            "senderAccountNo": "6715343247"
+        }
+    ],
+    "metadata": {
+        "minDate": "2026-01-02T18:30:00.000Z",
+        "maxDate": "2026-08-02T18:30:00.000Z",
+        "recordCount": 40
+    }
+}
